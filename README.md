@@ -1,1 +1,1 @@
-# mybiblehubapp.github.io
+# mybiblewalkapp.github.io
